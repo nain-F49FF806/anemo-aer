@@ -7,7 +7,8 @@
 
     <string name="anemo_description">Stockage local privé</string>
     <string name="anemo_info">Les fichiers stockés dans le stockage Aer sont privés et les autres applications ne peuvent pas y accéder sans le consentement de l\'utilisateur.</string>
-
+    <string name="anemo_error">Avant Android 11, le stockage externe était facilement visible par les autres applications. Préférez le stockage interne pour une meilleure confidentialité.</string>
+  
     <string name="password_label">Mot de passe d\'Aer</string>
 
     <string name="password_hint_field">Mot de passe</string>
@@ -18,8 +19,10 @@
     <string name="password_error_mismatch">Les mots de passe ne concordent pas</string>
     <string name="password_error_wrong">Mot de passe erroné</string>
 
-    <string name="password_input_message">Taper votre mot de passe pour déverrouiller le stockage Aer</string>
+    <string name="password_input_message">Taper votre mot de passe pour déverrouiller le stockage d\'Aer</string>
     <string name="password_input_action">Déverrouiller</string>
+    <string name="password_input_biometric_message">Authentifiez-vous pour déverrouiller le stockage d\'Aer</string>
+    <string name="password_input_biometric_fallback">Utiliser le mot de passe</string>
 
     <string name="password_set_title">Ajouter un mot de passe par sécurité</string>
     <string name="password_set_message">Définissez un mot de passe pour verrouiller l\'accès au stockage Aer.</string>
@@ -59,5 +62,13 @@
     <string name="configuration_password_change">Modifier le mot de passe</string>
     <string name="configuration_storage_lock">Verrouiller l\'accès au stockage</string>
     <string name="configuration_storage_unlock">Déverrouiller l\'accès au stockage</string>
+    <string name="configuration_storage_unlock_biometric">Autoriser le déverrouillage du stockage avec vos données biométrique</string>
     <string name="configuration_storage_lock_auto">Verrouiller automatiquement l\'accès après 15 minutes</string>
+    <string name="shortcut_storageconfig_long">Paramètres du stockage</string>
+    <string name="shortcut_storageconfig_short">Config du stockage</string>
+    <string name="shortcut_storageconfig_disabled">Configuration du stockage (Désactivé)</string>
+    <string name="storage_config_select_help">Appuyez pour sélectionner / Faites glisser pour réorganiser:</string>
+    <string name="storage_config_screen_title">Backend du stockage d\'Aer</string>
+    <string name="configuration_auto_lock_delay_minutes_label">Temporisation du verrouillage automatique (en minutes)</string>
+
 </resources>
